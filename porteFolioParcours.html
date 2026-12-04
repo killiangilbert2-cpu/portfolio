@@ -1,86 +1,70 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 
 <head>
     <meta charset="utf-8" />
-    <title>Portefolio parcours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Parcours</title>
     <link rel="stylesheet" href="porteFolio.css">
 </head>
 
 <body>
-    <div class=bandeauhaut>
-        <a href="index.html"> Présentation </a>
-        <a href="porteFolioParcours.html"> Parcours </a>
-        <a href="porteFolioObjectifs.html"> Objectifs </a>
-        <a href="porteFolioContact.html"> Contact </a>
-    </div>
-    <!-- BTN Technicien conception et réalisation de système automatiser-->
-    <button type="button" id="btnCRSA" aria-expanded="false" aria-controls="txtCRSA">
-        BTS CRSA
-    </button>
-    <div id="txtCRSA" hidden>
-        <p>J'ai obtenu un BTS CRSA (Conception et réalisation de systèmes automatisé) en 2022<br><br>
-            Durant se BTS j'ai pu apprendre les bases de la sécurité en entreprise<br>
-            autour d'environnement électrique et pneumatique.<br>
-            J'ai pu concevoir avec 4 de mes camarades un porte palettes automatisé<br>
-            un projet très intéressent puisque la répartition de nos tâches à était<br>
-            très importante pour notre organisation en vue de réspecter le cahier des<br>
-            charges qui nous était imposé.
-            Se BTS à était très intéressent surtout pour apprendre la vie dans un environnement<br>
-            d'entreprise industrielle, mais aussi de savoir s'organiser et travailler en équipe.
-        </p>
-    </div>
-    <!-- BTN Technicien Conducteur de ligne -->
-    <button type="button" id="btnCond" aria-expanded="false" aria-controls="txtCond">
-        Conducteur de ligne
-    </button>
-    <div id="txtCond" hidden>
-        <p> Suite à mon BTS CRSA, j'ai travail 6 mois dans l'entrepise STELLANTIS<br>
-            j'ai eu le poste de conducteur de ligne, ce qui consiste a gérer une<br>
-            ligne de production automatisé, ici elle permetter de contrôler la<br>
-            conformité d'arbres primaire de boîte de vitesse. Une expérience courte<br>
-            et enrichissente qui ma permis d'une part de me rendre compte que ce<br>
-            n'était pas ce que je voulais faire de ma vie mais malgré tout appris<br>
-            la vie et l'environnement du monde du travail.
-        </p>
-    </div>
-    <!-- BTN Technicien assistance en informatique -->
-    <button type="button" id="btnTech" aria-expanded="false" aria-controls="txtTech">
-        Techicien HelpDesk
-    </button>
-    <div id="txtTech" hidden>
-        <p>
-        </p>
-    </div>
+    <nav class="bandeauhaut" aria-label="Navigation principale">
+        <a href="index.html">Présentation</a>
+        <a class="active" aria-current="page" href="porteFolioParcours.html">Parcours</a>
+        <a href="porteFolioVeille.html">Veille technologique</a>
+        <a href="porteFolioContact.html">Contact</a>
+    </nav>
 
-    <script>
-        const bouton = document.getElementById("btnCRSA");
-        const texte = document.getElementById("txtCRSA");
+    <main class="contenu">
+        <header class="page-header">
+            <p class="surtitre">BTS SIO · Option SISR</p>
+            <h1>Mon parcours</h1>
+            <p class="intro">Les formations et expériences qui m'ont mené jusqu'à l'informatique.</p>
+        </header>
 
-        bouton.addEventListener("click", () => {
-            const estOuvert = !texte.hidden;
-            texte.hidden = estOuvert;
-            bouton.setAttribute("aria-expanded", String(!estOuvert));
-            bouton.textContent = estOuvert ? "BTS CRSA" : "FERMER BTS CRSA";
-        });
+        <div class="timeline">
+            <!-- BTS Conception et réalisation de systèmes automatisés -->
+            <article class="etape">
+                <h2>BTS CRSA</h2>
+                <p class="meta">Diplôme obtenu en 2022</p>
+                <p>J'ai obtenu un BTS CRSA (Conception et réalisation de systèmes automatisés) en 2022.</p>
+                <p>Durant ce BTS, j'ai pu apprendre les bases de la sécurité en entreprise autour d'environnements
+                    électriques et pneumatiques. J'ai pu concevoir, avec quatre de mes camarades, un porte-palettes
+                    automatisé, un projet très intéressant puisque la répartition de nos tâches a été très importante
+                    pour notre organisation en vue de respecter le cahier des charges qui nous était imposé.</p>
+                <p>Ce BTS a été très intéressant, surtout pour apprendre la vie dans un environnement d'entreprise
+                    industrielle, mais aussi pour savoir s'organiser et travailler en équipe.</p>
+            </article>
 
-        const btnCond = document.getElementById("btnCond");
-        const txtCond = document.getElementById("txtCond");
+            <!-- Conducteur de ligne -->
+            <article class="etape">
+                <h2>Conducteur de ligne</h2>
+                <p class="meta">6 mois · Stellantis</p>
+                <p>Suite à mon BTS CRSA, j'ai travaillé 6 mois dans l'entreprise Stellantis. J'ai eu le poste de
+                    conducteur de ligne, ce qui consiste à gérer une ligne de production automatisée ; ici, elle
+                    permettait de contrôler la conformité d'arbres primaires de boîte de vitesses.</p>
+                <p>Une expérience courte et enrichissante qui m'a permis, d'une part, de me rendre compte que ce n'était
+                    pas ce que je voulais faire de ma vie, mais malgré tout d'apprendre la vie et l'environnement du
+                    monde du travail.</p>
+            </article>
 
-        btnCond.addEventListener("click", () => {
-            const condOpen = !txtCond.hidden;
-            txtCond.hidden = condOpen;
-            btnCond.setAttribute("aria-expanded", String(!condOpen));
-            btnCond.textContent = condOpen ? "Conducteur de ligne" : "FERMER Conducteur de ligne";
-        });
+            <!-- Technicien d'assistance en informatique -->
+            <article class="etape">
+                <h2>Technicien HelpDesk</h2>
+                <p class="meta">6 mois · AFPI de Valenciennes</p>
+                <p>J'ai effectué une formation de technicien d'assistance en informatique pendant 6 mois à l'AFPI de
+                    Valenciennes. L'objectif était d'apprendre les bases du hardware, du support utilisateur avec
+                    système de ticketing et de la gestion d'un Active Directory.</p>
+                <p>Pendant 6 semaines dans cette formation, j'ai participé à un stage à l'Esperanderie, qui m'a permis
+                    de travailler sur des cas réels de support, sur les outils Microsoft Intune et Endpoint, et sur des
+                    équipements Cisco comme des AP wifi et des switchs.</p>
+            </article>
+        </div>
+    </main>
+    <footer>
+        <p>Portfolio · Gilbert Killian</p>
+    </footer>
+</body>
 
-        const btnTech = document.getElementById("btnTech");
-        const txtTech = document.getElementById("txtTech");
-
-        btnTech.addEventListener("click", () => {
-            const condTech = !txtTech.hidden;
-            txtTech.hidden = condTech;
-            btnTech.setAttribute("aria-expanded", String(!condTech));
-            btnTech.textContent = condTech ? "Conducteur de ligne" : "FERMER Conducteur de ligne";
-        });
-    </script>
+</html>
