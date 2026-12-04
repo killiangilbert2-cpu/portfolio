@@ -1,26 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 
 <head>
     <meta charset="utf-8" />
-    <title>Portefolio GK</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio GK</title>
     <link rel="stylesheet" href="porteFolio.css">
 </head>
 
 <body>
-    <div class=bandeauhaut>
-        <a href="index.html"> Présentation </button>
-            <a href="porteFolioParcours.html"> Parcours </a>
-            <a href="porteFolioObjectifs.html"> Objectifs </a>
-            <a href="porteFolioContact.html"> Contact </a>
-    </div>
-    <div>
-        <h1> Administrateur système et réseau </h1>
-        <div>
-            <p> Dans mon portefolio je vous parle de mon parcours, de mes projets et objectifs</p> <br>
-            <p> Actuellement en BTS SIO (services informatique aux organisation) en spécialité <br>
-                SISR (Solution d'infrastructure système et réseaux), je suis en recherche de stage <br>
-                dans se domaine.</p>
-        </div>
-    </div>
+    <nav class="bandeauhaut" aria-label="Navigation principale">
+        <a class="active" aria-current="page" href="index.html">Présentation</a>
+        <a href="porteFolioParcours.html">Parcours</a>
+        <a href="porteFolioVeille.html">Veille technologique</a>
+        <a href="porteFolioContact.html">Contact</a>
+    </nav>
+
+    <main class="contenu">
+        <header class="page-header">
+            <p class="surtitre">BTS SIO · Option SISR</p>
+            <h1>Administrateur système et réseau</h1>
+            <p class="intro">Dans mon portfolio, je vous parle de mon parcours, de mes projets et de mes objectifs.</p>
+        </header>
+
+        <section class="section-veille">
+            <h2>Ma formation actuelle</h2>
+            <p>Actuellement en BTS SIO (Services informatiques aux organisations), spécialité SISR (Solutions
+                d'infrastructure, systèmes et réseaux), je suis à la recherche d'un stage dans le domaine du réseau et
+                de son infrastructure.</p>
+        </section>
+
+        <section class="section-veille">
+            <h2>Ma recherche de stage</h2>
+            <p>Je cherche dans ce même domaine puisque j'adore travailler sur des environnements Active Directory, mais
+                aussi pouvoir aider les personnes ayant besoin d'aide en informatique.</p>
+            <div class="stage">
+                <span class="badge">📅 Du 24 mai au 2 juillet</span>
+                <span class="badge">💼 Stage non rémunéré</span>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Portfolio · Gilbert Killian</p>
+    </footer>
 </body>
+
+</html>
