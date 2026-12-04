@@ -10,9 +10,13 @@
     --ombre: 0 10px 30px rgba(24, 49, 83, .08);
 }
 
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     margin: 0;
@@ -31,7 +35,7 @@ body {
     gap: 8px;
     padding: 14px 20px;
     background: var(--bleu-fonce);
-    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .12);
 }
 
 .bandeauhaut a {
@@ -47,18 +51,24 @@ body {
 .bandeauhaut a:hover,
 .bandeauhaut a:focus-visible,
 .bandeauhaut a.active {
-    background: rgba(255,255,255,.17);
+    background: rgba(255, 255, 255, .17);
     outline: none;
 }
 
-.bandeauhaut a:hover { transform: translateY(-1px); }
+.bandeauhaut a:hover {
+    transform: translateY(-1px);
+}
 
 .contenu {
     width: min(1050px, calc(100% - 36px));
     margin: 42px auto 64px;
 }
 
-h1, h2, h3 { line-height: 1.25; }
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+}
 
 h1 {
     margin: 0 0 14px;
@@ -72,9 +82,13 @@ h2 {
     font-size: 1.45rem;
 }
 
-h3 { color: var(--bleu-fonce); }
+h3 {
+    color: var(--bleu-fonce);
+}
 
-p { color: var(--texte-secondaire); }
+p {
+    color: var(--texte-secondaire);
+}
 
 .page-header {
     padding: 38px;
@@ -122,19 +136,34 @@ p { color: var(--texte-secondaire); }
     border-radius: 12px;
 }
 
-.carte h3 { margin: 8px 0; }
+.carte h3 {
+    margin: 8px 0;
+}
 
-.carte p { margin-bottom: 0; }
+.carte p {
+    margin-bottom: 0;
+}
 
-.icone { font-size: 1.8rem; }
+.icone {
+    font-size: 1.8rem;
+}
 
-.sources { padding-left: 22px; }
+.sources {
+    padding-left: 22px;
+}
 
-.sources li { margin: 9px 0; color: var(--texte-secondaire); }
+.sources li {
+    margin: 9px 0;
+    color: var(--texte-secondaire);
+}
 
-a { color: var(--bleu); }
+a {
+    color: var(--bleu);
+}
 
-a:hover { color: var(--accent); }
+a:hover {
+    color: var(--accent);
+}
 
 .note {
     padding: 12px 16px;
@@ -143,7 +172,9 @@ a:hover { color: var(--accent); }
     border-radius: 5px;
 }
 
-.table-wrapper { overflow-x: auto; }
+.table-wrapper {
+    overflow-x: auto;
+}
 
 table {
     width: 100%;
@@ -151,14 +182,18 @@ table {
     min-width: 620px;
 }
 
-th, td {
+th,
+td {
     padding: 13px 15px;
     text-align: left;
     vertical-align: top;
     border-bottom: 1px solid var(--bordure);
 }
 
-th { color: var(--bleu-fonce); background: #f3f7fd; }
+th {
+    color: var(--bleu-fonce);
+    background: #f3f7fd;
+}
 
 footer {
     padding: 16px;
@@ -166,54 +201,146 @@ footer {
     background: var(--bleu-fonce);
 }
 
-footer p { margin: 0; color: #e8effb; }
-
-/* Les pages existantes conservent leur contenu tout en profitant d'une mise en page lisible. */
-body > h1,
-body > div:not(.bandeauhaut),
-body > button,
-body > p {
-    margin-left: auto;
-    margin-right: auto;
+footer p {
+    margin: 0;
+    color: #e8effb;
 }
 
-body > h1 { width: min(1000px, calc(100% - 36px)); margin-top: 40px; }
-
-body > div:not(.bandeauhaut) {
-    width: min(1000px, calc(100% - 36px));
+[hidden] {
+    display: none !important;
 }
 
-button {
-    margin: 24px 0 8px max(18px, calc((100% - 1000px) / 2));
-    padding: 12px 20px;
-    color: white;
-    background: var(--bleu);
-    border: 0;
-    border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 700;
-    cursor: pointer;
+@media (max-width: 700px) {
+    .bandeauhaut {
+        gap: 3px;
+        padding: 10px;
+    }
+
+    .bandeauhaut a {
+        padding: 8px 10px;
+        font-size: .92rem;
+    }
+
+    .contenu {
+        width: min(100% - 24px, 1050px);
+        margin-top: 22px;
+    }
+
+    .page-header,
+    .section-veille {
+        padding: 22px;
+    }
+
+    .cartes {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Parcours : frise chronologique */
+.timeline {
+    position: relative;
+    margin: 24px 0 0;
+    padding-left: 30px;
+    border-left: 3px solid var(--bordure);
 }
 
-button:hover, button:focus-visible { background: var(--bleu-fonce); }
-
-#txtCRSA, #txtCond, #txtTech {
-    width: min(1000px, calc(100% - 36px));
-    margin: 0 auto 16px;
-    padding: 18px 22px;
-    background: white;
+.etape {
+    position: relative;
+    margin-bottom: 24px;
+    padding: 26px 28px;
+    background: var(--surface);
     border: 1px solid var(--bordure);
-    border-radius: 10px;
+    border-radius: 14px;
     box-shadow: var(--ombre);
 }
 
-[hidden] { display: none !important; }
+.etape::before {
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 32px;
+    width: 15px;
+    height: 15px;
+    background: var(--accent);
+    border: 3px solid var(--fond);
+    border-radius: 50%;
+}
+
+.etape h2 {
+    margin-bottom: 6px;
+}
+
+.etape .meta {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 3px 12px;
+    color: var(--bleu);
+    background: #eaf2ff;
+    border-radius: 999px;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.etape p:last-child {
+    margin-bottom: 0;
+}
+
+/* Présentation et contact */
+.stage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.badge {
+    padding: 10px 16px;
+    color: var(--bleu-fonce);
+    background: #eaf2ff;
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.contact-liste {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-liste li {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    padding: 13px 0;
+    color: var(--texte-secondaire);
+    border-bottom: 1px solid var(--bordure);
+}
+
+.contact-liste li:last-child {
+    border-bottom: 0;
+}
+
+.contact-liste strong {
+    min-width: 110px;
+    color: var(--bleu-fonce);
+}
 
 @media (max-width: 700px) {
-    .bandeauhaut { gap: 3px; padding: 10px; }
-    .bandeauhaut a { padding: 8px 10px; font-size: .92rem; }
-    .contenu { width: min(100% - 24px, 1050px); margin-top: 22px; }
-    .page-header, .section-veille { padding: 22px; }
-    .cartes { grid-template-columns: 1fr; }
-    button { margin-left: 12px; }
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .etape {
+        padding: 20px;
+    }
+
+    .etape::before {
+        left: -32px;
+    }
+
+    .contact-liste li {
+        flex-direction: column;
+        gap: 2px;
+    }
 }
