@@ -6,15 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Veille technologique sur les systèmes, réseaux et la cybersécurité." />
     <title>Portfolio - Veille technologique</title>
-    <link rel="stylesheet" href="portFolio.css">
+    <link rel="stylesheet" href="porteFolio.css">
 </head>
 
 <body>
     <nav class="bandeauhaut" aria-label="Navigation principale">
         <a href="index.html">Présentation</a>
-        <a href="portFolioParcours.html">Parcours</a>
-        <a class="active" aria-current="page" href="portFolioVeille.html">Veille technologique</a>
-        <a href="portFolioContact.html">Contact</a>
+        <a href="porteFolioParcours.html">Parcours</a>
+        <a class="active" aria-current="page" href="porteFolioVeille.html">Veille technologique</a>
+        <a href="porteFolioContact.html">Contact</a>
     </nav>
 
     <main class="contenu">
@@ -75,8 +75,6 @@
 
         <section class="section-veille">
             <h2>Suivi des actualités</h2>
-            <p class="note">Ajoute ici tes articles réellement consultés : indique la date, le titre, un court résumé
-                avec tes propres mots et ce que tu en retiens pour l'administration systèmes et réseaux.</p>
             <div class="table-wrapper">
                 <table>
                     <thead>
@@ -89,11 +87,65 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>À compléter</td>
-                            <td>Actualité suivie</td>
-                            <td>Résume ici l'information importante et son impact possible sur les infrastructures.</td>
-                            <td><a href="https://www.cert.ssi.gouv.fr/" target="_blank"
-                                    rel="noopener noreferrer">CERT-FR</a></td>
+                            <td>8 décembre 2026</td>
+                            <td><strong>CVE-2026-142748 « NemesIIS »</strong><br>Exécution de code à distance dans
+                                IIS / ASP.NET (.NET Framework) · CVSS 9.8 (critique)</td>
+                            <td>
+                                <p>Faille d'injection de code (CWE-94) corrigée par Microsoft lors du Patch Tuesday de
+                                    décembre 2026. Elle touche la compilation dynamique d'ASP.NET : une seule requête
+                                    HTTP forgée, sans authentification, peut suffire à exécuter du code sur un serveur
+                                    IIS avec ASP.NET activé, ce qui correspond à une configuration très courante.</p>
+                                <p><strong>Versions concernées :</strong> .NET Framework 3.5, 4.6.2 à 4.8.1. Les
+                                    versions .NET Core et .NET 5+ ne sont pas touchées.</p>
+                                <p><strong>Exploitation :</strong> des tentatives d'attaque ont déjà été observées et la
+                                    CISA a ajouté la faille à son catalogue des vulnérabilités exploitées (KEV).</p>
+                                <p><strong>Ce que j'en retiens :</strong> pour un administrateur, il faut recenser les
+                                    serveurs IIS / ASP.NET, appliquer la mise à jour de sécurité .NET Framework de
+                                    décembre 2026 puis redémarrer. Si le correctif ne peut pas être appliqué
+                                    immédiatement, une règle de protection sur un WAF limite temporairement le risque.
+                                    C'est un bon exemple de l'importance de la gestion des correctifs et de
+                                    l'inventaire des services exposés.</p>
+                            </td>
+                            <td>
+                                <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+                                    target="_blank" rel="noopener noreferrer">Microsoft MSRC</a><br>
+                                <a href="https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/"
+                                    target="_blank" rel="noopener noreferrer">Help Net Security</a><br>
+                                <a href="https://trustedsec.com/blog/nemesiis-detection-and-response" target="_blank"
+                                    rel="noopener noreferrer">TrustedSec</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>8 décembre 2026</td>
+                            <td><strong>AWS et Microsoft Azure désignés « contrôleurs d'accès »</strong><br>Règlement
+                                européen sur les marchés numériques (DMA)</td>
+                            <td>
+                                <p>Le 8 décembre 2026, la Commission européenne a désigné Amazon (pour AWS) et
+                                    Microsoft (pour Azure) comme contrôleurs d'accès. C'est la première fois que des
+                                    services cloud reçoivent ce statut. Ils ont six mois, soit jusqu'à juin 2027, pour
+                                    se mettre en conformité.</p>
+                                <p><strong>Ce que cela change :</strong> le DMA interdit notamment de favoriser ses
+                                    propres services et impose des exigences d'interopérabilité et de portabilité des
+                                    données. Les clients devraient donc pouvoir changer de fournisseur ou combiner
+                                    plusieurs clouds plus facilement.</p>
+                                <p><strong>Contexte :</strong> la décision fait suite à des enquêtes de marché ouvertes
+                                    en novembre 2025. Ni AWS ni Azure n'atteignaient les seuils chiffrés qui déclenchent
+                                    automatiquement le statut : la désignation repose sur l'analyse de leur position.
+                                    Amazon a annoncé un recours devant la justice européenne, et Microsoft souligne que
+                                    Google Cloud n'est pas visé.</p>
+                                <p><strong>Ce que j'en retiens :</strong> pour une infrastructure hébergée dans le
+                                    cloud, il faut anticiper la dépendance à un fournisseur (vendor lock-in), prévoir la
+                                    réversibilité et la portabilité des données, et suivre les évolutions des conditions
+                                    contractuelles et techniques qui pourraient en découler.</p>
+                            </td>
+                            <td>
+                                <a href="https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf" target="_blank"
+                                    rel="noopener noreferrer">Commission européenne</a><br>
+                                <a href="https://fr.euronews.com/2026/12/08/ue-soumet-les-clouds-damazon-et-microsoft-aux-regles-du-dma"
+                                    target="_blank" rel="noopener noreferrer">Euronews</a><br>
+                                <a href="https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/"
+                                    target="_blank" rel="noopener noreferrer">Next</a>
+                            </td>
                         </tr>
                     </tbody>
                 </table>
